@@ -1,6 +1,6 @@
 # xunlei-speedup-docker
 
-基于 [Sakamakiiizayoi/xunlei-speedup-oauth](https://github.com/Sakamakiiizayoi/xunlei-speedup-oauth) 封装的多架构 Docker 镜像（支持 `linux/amd64`、`linux/arm64`、`linux/arm/v7`），开箱即用，自动刷新 OAuth Token 并定时续期迅雷快鸟宽带提速。
+基于 [Sakamakiiizayoi/xunlei-speedup-oauth](https://github.com/Sakamakiiizayoi/xunlei-speedup-oauth) 封装的 ARM64 Docker 镜像（`linux/arm64`，面向 Armbian 机顶盒与 ARM64 路由器），开箱即用，自动刷新 OAuth Token 并定时续期迅雷快鸟宽带提速。
 
 ## 快速使用
 
