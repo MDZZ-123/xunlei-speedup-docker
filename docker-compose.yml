@@ -1,0 +1,14 @@
+services:
+  xunlei-speedup:
+    image: ghcr.io/mdzz-123/xunlei-speedup-docker:latest
+    container_name: xunlei-speedup
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      INTERVAL_SECONDS: "2700"
+      XL_DEVICE_ID: "填你的x-device-id"
+      XL_ACCOUNT_REFRESH_TOKEN: "填你的refresh_token"
+      # XL_ACCOUNT_DEVICE_SIGN: ""
+      # XL_DEBUG: "1"
+    volumes:
+      - ./data:/data
